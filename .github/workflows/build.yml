@@ -24,9 +24,9 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: gradle --no-daemon :app:assembleDebug
-      - run: cp app/build/outputs/apk/debug/app-debug.apk YKG-Live-TV-v1.1.apk
+      - run: cp app/build/outputs/apk/debug/app-debug.apk YKG-Live-TV-v1.2.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: YKG-Live-TV-v1.1-APK
-          path: YKG-Live-TV-v1.1.apk
+          name: YKG-Live-TV-v1.2-APK
+          path: YKG-Live-TV-v1.2.apk
           if-no-files-found: error
