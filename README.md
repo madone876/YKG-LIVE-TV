@@ -1,3 +1,2 @@
-# YKG Live TV & Sports
-
-Android viewing guide for Jamaican TV and international sports. Opens official providers; subscriptions and geographic restrictions remain in force. No rebroadcasting or paid API. Build the debug APK with GitHub Actions.
+# YKG Live TV & Sports 1.1
+Native Media3 IPTV player. Public broadcaster playlist sources: Broadcast Atlas official and FreeCastHub sports. Availability and rights are not independently guaranteed. No bypass of paid TV. Import authorized HTTPS M3U files or URLs and direct media links. No automatic browser redirects. Favorites, search, categories, full screen, channel switching, retries. EPG, Xtream-specific login and casting are not included. Local source cache replaces the channel list on each import. Build debug APK via Actions.
